@@ -27,6 +27,6 @@ variable "ec2_default_root_storage_size" {
 
 variable "environment" {
   #description = "The environment for the resources"
-  default = "dev"
+  default = "prd"
   type    = string
 }
