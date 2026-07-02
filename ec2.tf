@@ -55,7 +55,7 @@ resource "aws_instance" "my_instance" {
   # count = 2 # meta argument to create multiple instances
   for_each = tomap({
     my_instance_1 = "t3.micro"
-     my_instance_2 = "t3.micro"
+    #  my_instance_2 = "t3.micro"
   })
 
   depends_on = [aws_security_group.my_security_group, aws_key_pair.my_key]
